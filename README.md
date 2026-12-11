@@ -1,0 +1,4 @@
+# Contos Clássicos (Torah Stories for Kids)
+
+Páginas legais do app iOS Contos Clássicos (EG Digital): `terms.html`, `privacy.html`, `support.html`.
+Publicadas em https://hermesdigitalbr-spec.github.io/torah-stories-legal/
